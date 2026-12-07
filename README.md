@@ -80,6 +80,7 @@
 - No chance both or all reviewers will reject it.
 - The paper will reach the reviewers and will definitely not be desk-rejected.
 - After the 3rd round of revisions on the 5th journal of my 15-journal shortlist, I will recognize my own paper.
+- At that point, I will still care.
 
 ---
 
