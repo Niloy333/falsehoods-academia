@@ -89,9 +89,11 @@
 - The paper has been accepted; it will be online by tomorrow, or two to three days at the latest.
 - Once the paper is published, bells will ring in heaven, and the whole world will know my name and work by the day after.
 - An invitation to attend the next Nobel Prize ceremony is well within the realm of possibility.
-- People will read my paper from top to bottom and contact me for collaborations.
+- People will read my paper from top to bottom and contact me to express their appreciation.
+- People will read my paper from top to bottom and contact me for collaboration.
 - People will read my paper from top to bottom.
 - People will read my paper.
+- People will know it exists.
 
 ---
 
