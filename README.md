@@ -55,6 +55,7 @@
 - I will submit the paper well before the deadline.
 - I will submit the paper on the morning of the deadline day.
 - I will definitely not nitpick it until the final hour of the deadline day.
+- No need to check if they extended the deadline.
 - This journal is the right choice for my paper because it publishes papers in my field.
 - The impact factor of the journal does not matter at all.
 - My paper is built on an entirely novel idea; there is no chance it will be desk-rejected.
