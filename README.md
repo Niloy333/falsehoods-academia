@@ -103,4 +103,4 @@
 
 ---
 
-*Inspired by [Falsehoods programmers believe about time](https://infiniteundo.com/post/25326999628/falsehoods-programmers-believe-about-time), [Falsehoods programmers believe about programming](https://chiselapp.com/user/ttmrichter/repository/gng/doc/trunk/output/falsehoods.html), and the [Awesome Falsehood megathread](https://github.com/kdeldycke/awesome-falsehood).*
+*Inspired by [Falsehoods about time](https://infiniteundo.com/post/25326999628/falsehoods-programmers-believe-about-time), [Falsehoods about programming](https://chiselapp.com/user/ttmrichter/repository/gng/doc/trunk/output/falsehoods.html), and the [Awesome Falsehood megathread](https://github.com/kdeldycke/awesome-falsehood).*
